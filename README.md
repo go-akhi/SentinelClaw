@@ -1,2 +1,1 @@
-# SentinelClaw
-**Sentinel-Claw** is a standalone security wrapper written in **Rust** using the **Aya** eBPF framework. It sits between the AI Agent and the Linux Kernel, acting as a programmable firewall for system calls.
+Sentinel-Claw moves AI safety from "hoping the LLM follows instructions" to **mathematical certainty** enforced by the kernel. By decoupling the security logic from the agent itself, it provides a robust, high-performance defense mechanism that is indispensable for the future of autonomous systems engineering.
